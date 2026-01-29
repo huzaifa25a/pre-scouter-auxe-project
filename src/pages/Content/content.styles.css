@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#auxeeSection::-webkit-scrollbar {
+  width: 4px;
+}
+.Gor6zc {
+  display: inline-grid !important;
+  justify-content: center !important;
+}
+.pla-unit-img-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.pymv4e {
+  color: #7eaaff !important;
+}
+#auxeeSection::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+#auxeeSection::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 100px;
+}
+
+#auxeeSection::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+#demo-simple-select-standard {
+  padding-right: 0 !important;
+}
+
+.MuiPaper-root .MuiPaper-elevation {
+  top: 614px !important;
+  left: 1142px !important;
+  z-index: 9999999 !important;
+  position: fixed !important;
+}
+
+.css-10nakn3-MuiModal-root-MuiPopover-root-MuiMenu-root {
+  position: static !important;
+}
+
+#simple-popover {
+  position: absolute !important;
+  z-index: 13000;
+}
+
+.css-3bmhjh-MuiPaper-root-MuiPopover-paper {
+  height: 168px;
+  overflow-y: auto;
+}
+.aajZCb {
+  position: relative !important;
+  left: -24px !important;
+}
+.WzNHm {
+  right: 40px !important;
+}
+.logo {
+  left: -190px !important;
+  top: 0px !important;
+}
+.RNNXgb {
+  left: -24px !important;
+  margin-top: -16px !important;
+}
+
+.gb_B {
+  margin-top: -18px;
+  margin-left: 8px;
+}
+
+.yuRUbf > div > span > a {
+  color: #8ab4f8;
+  text-decoration: none;
+  -webkit-tap-highlight-color: rgba(255, 255, 255, 0.1);
+}
+
+.yuRUbf > div > span > a:visited {
+  color: #c58af9;
+}
+
+.H3TZoe > div > a {
+  color: #8ab4f8;
+  text-decoration: none;
+  -webkit-tap-highlight-color: rgba(255, 255, 255, 0.1);
+}
+
+.VttTV > div > h3 > a {
+  color: #8ab4f8;
+  text-decoration: none;
+  -webkit-tap-highlight-color: rgba(255, 255, 255, 0.1);
+}
+
+.main {
+  width: 98.93vw !important;
+}
+
+.sfbg {
+  width: 1400px;
+}
+
+.tsf {
+  margin-left: 51px;
+}
+
+.PHj8of {
+  margin-right: 20px;
+}
+
+.crJ18e {
+  margin-left: -10px;
+}
+
+.Q3DXx.Efnghe {
+  position: absolute !important;
+  top: 3px !important;
+  left: 89vw !important;
+}
+
+.qogDvd {
+  margin-top: 7px;
+}
+
+.dodTBe {
+  margin-top: -7px;
+}
+.iAIpCb {
+  margin-bottom: 8px;
+}
+
+.GCSyeb {
+  margin-left: -1px;
+  width: 99vw;
+}
+.loJjTe {
+  display: ruby;
+  margin-bottom: 6px;
+}
+.r2VLS {
+  padding: 5px 0 1px 5px !important;
+}
+.e9EfHf {
+  margin-top: 17px !important;
+}
+
+/* Example Styles */
+.cross-button {
+  position: absolute;
+  top: -10px;
+  left: -15px;
+  cursor: pointer;
+}
+
+.cross-icon {
+  width: 21px;
+  height: 21px;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 22px;
+  left: -208px;
+  visibility: hidden;
+  background-color: black;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.cross-button:hover .tooltip {
+  visibility: visible;
+}
+
+.float-icon-container {
+  display: flex;
+  align-items: center;
+  background-color: #e5e9ebd3;
+  padding: 8px;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: width 0.3s ease;
+  width: 87px;
+  height: 64px;
+  margin-top: 125px;
+  margin-right: 16px;
+}
+
+.float-icon-container.expanded {
+  width: 220px;
+}
+
+.float-icon-container .ms-teams-icon {
+  width: 55px;
+  height: 47px;
+  transition: width 0.3s ease;
+}
+
+.float-icon-container .three-dots-icon {
+  width: 24px;
+  height: 24px;
+  transition: width 0.3s ease;
+}
+
+.document-count-text {
+  height: 40px;
+  width: 141px;
+  color: #1e2a47;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  margin-left: 8px;
+  transition: opacity 0.3s ease;
+}

@@ -1,0 +1,92 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.6",
+  "name": "Auxee by PreScouter",
+  "description": "Automate routine tasks with Auxee Accelerator: AI-powered automation securely integrated with your internal systems.",
+  "background": {
+    "service_worker": "background.bundle.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApUyM4982yyW3ccJZ4KP0a8qJ8zwIHJWd66KaMYi/l+rBIN0btbmgYsyxuoSL9GQhYImbNN6aYfPojRqvrpuHGW18WThAMkG5X1IomjCGGJ799qkW8K+t7gARYOVIgj8cZpbYiVXWVV2aRVz6cqKjYkZLTaaEkYRABPVChddFxpHi2eOQOyeLoxCWwEWeTRwYuXcjbk3f9Hc9RksmdV/C3pbncQ3oIFQLraR/qOSpZtiK7KZ8bq0vhlfshACNqj3BrsnxkD+xKa7G0uvuIwftBzE8tivACdyitJBJPg22rG79J4JXO79MPGXOepcX4VXDkxqkziTvBZNIncfFFX6vqwIDAQAB",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "storage",
+    "identity",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "<all_urls>"
+  ],
+  "oauth2": {
+    "client_id": "434195162132-8bj9b84qpqft54agjcn8m7ucnq043lq2.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/userinfo.profile",
+      "https://www.googleapis.com/auth/userinfo.email",
+      "openid"
+    ]
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "img/icon-34.png"
+  },
+  "icons": {
+    "128": "img/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScript.bundle.js"
+      ],
+      "css": []
+    },
+    {
+      "matches": [
+        "https://www.google.com/search?*"
+      ],
+      "js": [
+        "contentScriptInternal.bundle.js"
+      ],
+      "css": []
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScriptFailedUrl.bundle.js"
+      ],
+      "css": []
+    }
+  ],
+  "content_security_policy": {
+    "script-src": [
+      "self",
+      "wasm-unsafe-eval",
+      "https://cdn.tailwindcss.com/",
+      "'unsafe-inline'"
+    ],
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'",
+    "sandbox": "script-src 'self' 'wasm-unsafe-eval'; sandbox allow-scripts; script-src 'self' 'https://www.googleapis.com'; object-src 'self'"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "content.styles.css",
+        "img/*",
+        "img/removeNotebook-icon.svg"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

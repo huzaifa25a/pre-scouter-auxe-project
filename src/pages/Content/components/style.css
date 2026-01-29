@@ -1,0 +1,179 @@
+#fIcn {
+  @tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.MuiPaper-root::-webkit-scrollbar {
+  width: 6px;
+}
+
+.MuiPaper-root::-webkit-scrollbar-track {
+  background: white;
+}
+
+.MuiPaper-root::-webkit-scrollbar-thumb {
+  background-color: #b9bfcb;
+  border-radius: 100px;
+}
+#demo-simple-select-standard {
+  padding-right: 0 !important;
+}
+
+.loader {
+  border: 6px solid #f3f3f3; /* Light gray */
+  border-top: 6px solid #3498db; /* Blue */
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.text-primary {
+  color: #3498db; /* Matches the loader color */
+}
+
+.bg-background-primary {
+  background-color: #f1f5fe; /* Example background color */
+}
+
+#auxeeSection::-webkit-scrollbar {
+  width: 4px;
+}
+
+#auxeeSection::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+#auxeeSection::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 100px;
+}
+
+#auxeeSection::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.MuiPaper-root .MuiPaper-elevation {
+  top: 614px !important;
+  left: 1142px !important;
+  z-index: 9999999 !important;
+  position: fixed !important;
+}
+
+.css-10nakn3-MuiModal-root-MuiPopover-root-MuiMenu-root {
+  position: static !important;
+}
+
+#simple-popover {
+  position: absolute !important;
+  z-index: 13000;
+}
+
+.css-3bmhjh-MuiPaper-root-MuiPopover-paper {
+  height: 168px;
+  overflow-y: auto;
+}
+.cross-button {
+  position: absolute;
+  top: -10px;
+  left: -15px;
+  cursor: pointer;
+}
+
+.cross-icon {
+  width: 21px;
+  height: 21px;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 22px;
+  left: -208px;
+  visibility: hidden;
+  background-color: black;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.cross-button:hover .tooltip {
+  visibility: visible;
+}
+
+.float-icon-container {
+  display: flex;
+  align-items: center;
+  background-color: #e5e9ebd3;
+  padding: 8px;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: width 0.3s ease;
+  width: 87px;
+  height: 64px;
+  margin-top: 125px;
+  margin-right: 16px;
+}
+
+.float-icon-container.expanded {
+  width: 220px;
+}
+
+.float-icon-container .ms-teams-icon {
+  width: 55px;
+  height: 47px;
+  transition: width 0.3s ease;
+}
+
+.float-icon-container .three-dots-icon {
+  width: 24px;
+  height: 24px;
+  transition: width 0.3s ease;
+}
+
+.document-count-text {
+  height: 40px;
+  width: 141px;
+  color: #1e2a47;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  margin-left: 8px;
+  transition: opacity 0.3s ease;
+}
+
+.space {
+  width: 10px;
+}
+
+.scrollBar::-webkit-scrollbar {
+  width: 9px;
+  height: 28px;
+}
+
+.scrollBar::-webkit-scrollbar-track {
+  background: white;
+}
+
+.scrollBar::-webkit-scrollbar-thumb {
+  background-color: #b9bfcb;
+  border-radius: 100px;
+  height: 28px;
+}

@@ -1,0 +1,27 @@
+#fIcon,
+.MuiButtonBase-root {
+  @tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+}
+
+/* .MuiSelect-select
+  .css-1rwwqow-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+  padding-right: 0 !important;
+} */
+
+#select-0 {
+  padding-right: 0px;
+}
+#select-1 {
+  padding-right: 0px;
+}
+#select-2 {
+  padding-right: 0px;
+}
+#select-3 {
+  padding-right: 0px;
+}
+#select-4 {
+  padding-right: 0px;
+}
